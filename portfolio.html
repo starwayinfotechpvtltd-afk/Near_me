@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – InteriorGrowth</title>
+  <meta name="description" content="Explore our curated portfolio of interior design marketing campaigns, from luxury villas to commercial spaces." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="logo-text">Interior<span class="gold">Growth</span></span>
+        <span class="logo-sub">Digital Marketing for Interior Designers</span>
+      </a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#case-study" class="nav-link">Case Studies</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn--gold navbar__cta">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.47 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.18 6.18l.97-.97a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Book Free Strategy Call
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PORTFOLIO HERO -->
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <p class="eyebrow">Our Portfolio</p>
+      <h1 class="page-hero__title">A Glimpse of Our Work</h1>
+      <p class="page-hero__desc">
+        Explore our curated portfolio of interior design marketing campaigns,
+        from luxury villas to commercial spaces.
+      </p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO FILTER + GRID -->
+  <section class="portfolio-section">
+    <div class="container">
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="All Projects">All Projects</button>
+        <button class="filter-btn" data-filter="Living Rooms">Living Rooms</button>
+        <button class="filter-btn" data-filter="Luxury Villas">Luxury Villas</button>
+        <button class="filter-btn" data-filter="Kitchens">Kitchens</button>
+        <button class="filter-btn" data-filter="Commercial">Commercial</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="portfolio-item" data-category="Living Rooms">
+          <img src="https://images.unsplash.com/photo-1758448755778-90ebf4d0f1e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Modern Luxury Living Room" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Living Rooms</span>
+            <p class="portfolio-title">Modern Luxury Living Room</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="Luxury Villas">
+          <img src="https://images.unsplash.com/photo-1768609239321-1cfe14893e80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Minimalist Villa" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Luxury Villas</span>
+            <p class="portfolio-title">Minimalist Villa</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="Living Rooms">
+          <img src="https://images.unsplash.com/photo-1707047754504-00df28c88971?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Luxury Bedroom Suite" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Living Rooms</span>
+            <p class="portfolio-title">Luxury Bedroom Suite</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="Kitchens">
+          <img src="https://images.unsplash.com/photo-1772567732996-bc693c4a016c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Modular Kitchen" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Kitchens</span>
+            <p class="portfolio-title">Modular Kitchen</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="Commercial">
+          <img src="https://images.unsplash.com/photo-1772001936267-b6058748eff4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Commercial Office Space" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Commercial</span>
+            <p class="portfolio-title">Commercial Office Space</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="Living Rooms">
+          <img src="https://images.unsplash.com/photo-1772563199191-6c25d80982b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Modern Dining Room" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Living Rooms</span>
+            <p class="portfolio-title">Modern Dining Room</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="Luxury Villas">
+          <img src="https://images.unsplash.com/photo-1672927936377-97d1be3976cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Luxury Villa Exterior" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Luxury Villas</span>
+            <p class="portfolio-title">Luxury Villa Exterior</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="Kitchens">
+          <img src="https://images.unsplash.com/photo-1752119491943-69bbabe34436?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Italian Kitchen Design" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Kitchens</span>
+            <p class="portfolio-title">Italian Kitchen Design</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-more">
+        <button class="btn btn--outline">
+          View All Projects
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE AUDIT FORM -->
+  <section class="audit-section" id="contact">
+    <div class="container audit__inner">
+      <div class="audit__left reveal">
+        <p class="eyebrow">Free Offer</p>
+        <h2 class="section-title section-title--white">
+          Get Your <span class="gold">Free</span> Digital Audit
+        </h2>
+        <p class="body-text body-text--muted">
+          We'll analyze your website, SEO, Instagram & competitors and send
+          you a detailed growth plan.
+        </p>
+        <div class="audit-features">
+          <div class="audit-feature">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Website Audit
+          </div>
+          <div class="audit-feature">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            SEO Audit
+          </div>
+          <div class="audit-feature">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Instagram Audit
+          </div>
+          <div class="audit-feature">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Competitor Analysis
+          </div>
+        </div>
+        <div class="audit-img-wrap">
+          <img src="https://images.unsplash.com/photo-1674230239291-ac27af1a35d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800" alt="Interior Designer Working" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="audit__right reveal reveal--delay">
+        <div class="audit-form-card" id="formCard">
+          <div class="form-success" id="formSuccess" style="display:none">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <h3>Thank You!</h3>
+            <p>We've received your request. Our team will contact you within 24 hours with your free digital audit.</p>
+          </div>
+          <form class="audit-form" id="auditForm">
+            <div class="form-row">
+              <input type="text" placeholder="Full Name *" required class="form-input" />
+              <input type="text" placeholder="Business Name *" required class="form-input" />
+            </div>
+            <div class="form-row">
+              <input type="text" placeholder="City *" required class="form-input" />
+              <input type="url" placeholder="Website URL" class="form-input" />
+            </div>
+            <div class="form-row">
+              <input type="tel" placeholder="Phone Number *" required class="form-input" />
+              <input type="email" placeholder="Email Address *" required class="form-input" />
+            </div>
+            <button type="submit" class="btn btn--gold btn--full">Get My Free Audit →</button>
+            <p class="form-note">100% Free. No credit card required. Results in 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonials__header reveal">
+        <p class="eyebrow">What Our Clients Say</p>
+        <h2 class="section-title">Trusted by Interior Designers<br />Across India</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card reveal">
+          <div class="quote-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="1.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+          </div>
+          <div class="stars">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"InteriorGrowth helped us get high-quality leads consistently. Our business has grown 3X in just 6 months!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#C9952A">NS</div>
+            <div>
+              <p class="author-name">— Neha Sharma</p>
+              <p class="author-studio">The Design House</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="quote-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="1.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+          </div>
+          <div class="stars">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"Their Instagram strategy and ads brought us amazing results. Highly professional and creative team."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#6B7280">AM</div>
+            <div>
+              <p class="author-name">— Arjun Mehta</p>
+              <p class="author-studio">Design Elements</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="quote-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="1.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+          </div>
+          <div class="stars">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"Best decision we made for our business. Our website and SEO ranking improved dramatically."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#374151">PV</div>
+            <div>
+              <p class="author-name">— Pooja Verma</p>
+              <p class="author-studio">Spaces &amp; Beyond</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-dots">
+        <span class="dot dot--active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo-text logo-text--lg">Interior<span class="gold">Growth</span></span>
+        <p class="logo-sub logo-sub--footer">Digital Marketing for Interior Designers</p>
+        <p class="footer__about">We help interior designers attract premium clients through SEO, Instagram growth, paid ads, and high-converting websites.</p>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Quick Links</h4>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="index.html#case-study">Case Studies</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Services</h4>
+        <ul class="footer__list">
+          <li><span>SEO for Interior Designers</span></li>
+          <li><span>Instagram Management</span></li>
+          <li><span>Meta Ads</span></li>
+          <li><span>Website Design</span></li>
+          <li><span>Lead Funnel Automation</span></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Let's Grow Your Business</h4>
+        <p class="footer__cta-desc">Book a free strategy call and see how we can help you get more clients.</p>
+        <a href="#contact" class="btn btn--gold btn--sm">📞 Book Free Strategy Call</a>
+        <div class="footer__contacts">
+          <div class="footer__contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.47 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.18 6.18l.97-.97a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +91 98765 43210
+          </div>
+          <div class="footer__contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            hello@interiorgrowth.in
+          </div>
+          <div class="footer__contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C9952A" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Mumbai, India
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2024 InteriorGrowth. All Rights Reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
